@@ -1,1 +1,1 @@
-Welcome to the newwind wiki!
+新しい風吹かします (適当)
