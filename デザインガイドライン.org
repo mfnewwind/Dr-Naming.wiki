@@ -1,3 +1,12 @@
 # デザインガイドライン
 
 ** 色指定
+基本的な色はここを参考に
+[[http://www.google.com/design/spec/style/color.html][Material Design - Color]]
+
+*** 使用色一覧
+|Color Name|HEX|使用箇所|
+|----------+---+----|
+|Light Blue 600|#039BE5|ロゴの青色部分、ヘッダー上部背景色、見出し、チェックボックス、ボタン　など|
+|Light Blue 300|#4FC3F7|ヘッダー下部背景色、行選択時背景色　など|
+|Light Blue 800|#0277BD|青ボタン影|
