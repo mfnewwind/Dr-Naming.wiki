@@ -19,10 +19,21 @@ Color Nameはここを参考にしてください。
 |Gray 600|#757575|基本文字色、ページャー右の「<>」|
 |Gray 800|#E0E0E0|基本文字より暗い文字、テーブルのデータ部分、ヘッダー見出し部分（変数名一覧ページなど）|
 
-*** 使用WEBフォント一覧
-|Font Name|Weight|使用箇所|
+*** 使用WEBフォント一覧（デフォルトの太さは全てRegular）
+|Font Name|使用箇所|
+|---------+----|
+|Roboto|英数字基本書体|
+|Noto Sans CJK JP|日本語基本書体|
+|Inconsolata|ソースコード書体|
+|Font Awesome|アイコン書体|
+
+*** フォントサイズ一覧
+|Font Size|Weight|使用箇所|
 |---------+------+----|
-|Roboto|Regular|英数字基本書体|
-|Noto Sans CJK JP|Regular|日本語基本書体|
-|Inconsolata|Regular|ソースコード書体|
-|Font Awesome|None|アイコン書体|
+|12px|Regular|ヘッダーリポジトリ数部分、リポジトリ選択ページチームごとのリポジトリ数部分|
+|14px|Regular|基本ボタンテキスト、ページャー|
+|16px|Regular|ヘッダーメニュー、フッターメニュー、タブメニュー|
+|18px|Regular|ヘッダー名前部分、リポジトリ選択ページチーム名部分、リポジトリパンくずリスト部分、選択リポジトリ数部分|
+|20px|Regular||
+|24px|Regular||
+|32px|Regular||
