@@ -42,4 +42,4 @@ Color Nameはここを参考にしてください。
 |Name|指示|
 |----+--|
 |ボタン|角丸2px、下影幅2px|
-|基本白地box|角丸2px、影　=box-shadow : 0px 1px 1px rgba(0, 0, 0, 0.4);=|
+|基本白地box|角丸2px、影　==box-shadow : 0px 1px 1px rgba(0, 0, 0, 0.4);==|
