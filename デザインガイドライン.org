@@ -1,6 +1,5 @@
 # デザインガイドライン
 
-** 色指定
 Color Nameはここを参考にしてください。
 [[http://www.google.com/design/spec/style/color.html][Material Design - Color]]
 
