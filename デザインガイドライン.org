@@ -3,7 +3,8 @@
 Color Nameはここを参考にしてください。
 [[http://www.google.com/design/spec/style/color.html][Material Design - Color]]
 
-*** レイアウトサイズ
+*** レイアウトサイズ（数値優先でお願いします）
+※具体的な指定がない部分は適宜調整
 [[https://cloud.githubusercontent.com/assets/11885003/7289168/2a959e5c-e9a7-11e4-9833-2a749c2d9e27.png]]
 
 *** 使用色一覧
