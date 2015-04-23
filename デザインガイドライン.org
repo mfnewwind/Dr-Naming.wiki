@@ -59,12 +59,12 @@ Color Nameはここを参考にしてください。
 
 |名前|html tag|
 |--+--------|
-|左矢印　< |=<i class="fa fa-angle-left"></i>=|
-|右矢印　> |=<i class="fa fa-angle-right"></i>=|
-|下矢印 ∧ |=<i class="fa fa-angle-down"></i>=|
-|上矢印 V |=<i class="fa fa-angle-up"></i>=|
-|星★|=<i class="fa fa-star"></i>=|
-|チェックマーク|=<i class="fa fa-check"></i>=|
+|左矢印　< |<i class="fa fa-angle-left"></i>|
+|右矢印　> |<i class="fa fa-angle-right"></i>|
+|下矢印 ∧ |<i class="fa fa-angle-down"></i>|
+|上矢印 V |<i class="fa fa-angle-up"></i>|
+|星★|<i class="fa fa-star"></i>|
+|チェックマーク|<i class="fa fa-check"></i>|
 
 
 *** フォントサイズ一覧
