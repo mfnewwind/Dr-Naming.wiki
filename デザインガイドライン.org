@@ -11,6 +11,8 @@
 ※具体的な指定がない部分は適宜調整
 [[https://cloud.githubusercontent.com/assets/11885003/7289168/2a959e5c-e9a7-11e4-9833-2a749c2d9e27.png]]
 
+*** 参考画像
+[[https://cloud.githubusercontent.com/assets/11885003/7289581/1d2cdd10-e9ad-11e4-9eec-374ed17456e3.PNG]]
 *** 使用色一覧
 Color Nameはここを参考にしてください。
 [[http://www.google.com/design/spec/style/color.html][Material Design - Color]]
