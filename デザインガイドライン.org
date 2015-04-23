@@ -1,13 +1,12 @@
 # デザインガイドライン
 
-Color Nameはここを参考にしてください。
-[[http://www.google.com/design/spec/style/color.html][Material Design - Color]]
-
 *** レイアウトサイズ（数値優先でお願いします）
 ※具体的な指定がない部分は適宜調整
 [[https://cloud.githubusercontent.com/assets/11885003/7289168/2a959e5c-e9a7-11e4-9833-2a749c2d9e27.png]]
 
 *** 使用色一覧
+Color Nameはここを参考にしてください。
+[[http://www.google.com/design/spec/style/color.html][Material Design - Color]]
 |Color Name|HEX|使用箇所|
 |----------+---+----|
 |Light Blue 600|#039BE5|ロゴの青色部分、ヘッダー上部背景色、青色見出し、青色テキスト、チェックボックス、ボタン、タブ選択時罫線　など|
