@@ -58,6 +58,7 @@ Color Nameはここを参考にしてください。
 [[http://fortawesome.github.io/Font-Awesome/][Font Awesome]]
 
 *** フォントサイズ一覧
+[[https://cloud.githubusercontent.com/assets/11885003/7295315/9831ca1a-e9ef-11e4-8734-e57e85b70b9c.png]]
 |Font Size|Weight|Css Name|使用箇所|
 |---------+------+----|
 |12px|Regular|.font12px|ヘッダーリポジトリ数部分、リポジトリ選択ページチームごとのリポジトリ数部分、コードビューバルーン識別子部分|
