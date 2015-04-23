@@ -46,7 +46,7 @@ Color Nameはここを参考にしてください。
 + Roboto
 =@import url(http://fonts.googleapis.com/css?family=Roboto:400,100,300,700,500,900);=
 + Font Awesome
-<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
+=<link rel='stylesheet' href='//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css'>=
 
 + 基本指定
 =font-family: 'Noto Sans Japanese', 'Roboto', "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;=
