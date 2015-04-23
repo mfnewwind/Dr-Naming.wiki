@@ -3,9 +3,9 @@
 *** ページ一覧
 |ページ|ファイル名|メモ|
 |---+-----+--|
-|トップページ（未ログイン）|index.html|基本のトップページ、顔|
-|トップページ（既ログイン）|index.html or top.html|ログインユーザートップページ|
-|紹介ページ|introduction.html|タブ2つ|
-|リポジトリ選択ページ|select_repo.html|新規GitHub認証直後に連携リポジトリ選択用、連携リポジトリ再選択用|
-|リポジトリ一覧ページ|repo_list.html|連携しているリポジトリ一覧|
-|変数名一覧/関数名一覧/クラス名一覧/コードビュー|name_list.html or variable_list.html、function_list.html、class_list.html、codeview.html|タブ4つあるけど、それぞれ別ページにするかは任せます|
+|トップページ（未ログイン）|index.jade|基本のトップページ、顔|
+|トップページ（既ログイン）|index.jade|ログインユーザートップページ|
+|紹介ページ|introduction.jade|タブ2つ|
+|リポジトリ選択ページ|select_repo.jade|新規GitHub認証直後に連携リポジトリ選択用、連携リポジトリ再選択用|
+|リポジトリ一覧ページ|/:user (連携ユーザーネーム)|連携しているリポジトリ一覧|
+|変数名一覧/関数名一覧/クラス名一覧/コードビュー|/:user/:repo |シングルページアプリケーション|
