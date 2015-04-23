@@ -12,7 +12,7 @@
 [[https://cloud.githubusercontent.com/assets/11885003/7289168/2a959e5c-e9a7-11e4-9833-2a749c2d9e27.png]]
 
 *** 参考画像
-ページ最上部へ行くボタン@フッター部分　直径48px
+ページ最上部へ行くボタン@フッター上部中央　直径48px
 [[https://cloud.githubusercontent.com/assets/11885003/7289581/1d2cdd10-e9ad-11e4-9eec-374ed17456e3.PNG]]
 
 *** 使用色一覧
