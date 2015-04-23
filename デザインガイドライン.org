@@ -40,7 +40,14 @@ Color Nameはここを参考にしてください。
 |Inconsolata|ソースコード書体|
 |Font Awesome|アイコン書体|
 
-基本指定
++ Noto Sans CJK JP
+=@import url(http://fonts.googleapis.com/earlyaccess/notosansjapanese.css);=
++ Roboto
+=@import url(http://fonts.googleapis.com/css?family=Roboto:400,100,300,700,500,900,100italic,300italic,400italic,500italic,700italic,900italic);=
++ Font Awesome
+=<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">=
+
++ 基本指定
 =font-family: 'Noto Sans Japanese', 'Roboto', "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;=
 =font-weight: 400;=
 
