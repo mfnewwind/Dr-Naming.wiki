@@ -1,4 +1,3 @@
-[[https://files.slack.com/files-pri/T04B92NNY-F04G1KKVC/sitemap-01.png]]
 *** ページ一覧
 |ページ|ファイル名|メモ|
 |---+-----+--|
