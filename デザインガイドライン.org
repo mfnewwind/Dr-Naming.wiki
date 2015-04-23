@@ -51,6 +51,9 @@ Color Nameはここを参考にしてください。
 =font-family: 'Noto Sans Japanese', 'Roboto', "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;=
 =font-weight: 400;=
 
++ Font Awesomeについてはここを参考に
+[[http://fortawesome.github.io/Font-Awesome/][Font Awesome]]
+
 *** フォントサイズ一覧
 |Font Size|Weight|Css Name|使用箇所|
 |---------+------+----|
