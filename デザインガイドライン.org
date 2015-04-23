@@ -40,6 +40,7 @@ Color Nameはここを参考にしてください。
 |Inconsolata|ソースコード書体|
 |Font Awesome|アイコン書体|
 
+基本指定
 =font-family: 'Noto Sans Japanese', 'Roboto', "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;=
 =font-weight: 400;=
 
