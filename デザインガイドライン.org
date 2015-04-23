@@ -57,6 +57,16 @@ Color Nameはここを参考にしてください。
 + Font Awesomeについてはここを参考に
 [[http://fortawesome.github.io/Font-Awesome/][Font Awesome]]
 
+|名前|html tag|
+|--+--------|
+|左矢印　< |<i class="fa fa-angle-left"></i>|
+|右矢印　> |<i class="fa fa-angle-right"></i>|
+|下矢印 ∧ |<i class="fa fa-angle-down"></i>|
+|上矢印 V |<i class="fa fa-angle-up"></i>|
+|星★|<i class="fa fa-star"></i>|
+|チェックマーク|<i class="fa fa-check"></i>|
+
+
 *** フォントサイズ一覧
 [[https://cloud.githubusercontent.com/assets/11885003/7295315/9831ca1a-e9ef-11e4-8734-e57e85b70b9c.png]]
 |Font Size|Weight|Css Name|使用箇所|
