@@ -68,6 +68,8 @@ Color Nameはここを参考にしてください。
 |上矢印 V |<i class="fa fa-angle-up"></i>|
 |警告▲!|<i class="fa fa-exclamation-triangle"></i>|
 |チェックマーク|<i class="fa fa-check"></i>|
+|コードファイルマーク|<i class="fa fa-file-code-o"></i>|
+|虫眼鏡マーク|<i class="fa fa-search"></i>|
 
 
 *** フォントサイズ一覧
