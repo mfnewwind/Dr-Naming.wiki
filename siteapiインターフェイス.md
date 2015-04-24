@@ -1,6 +1,6 @@
 ## siteapiとは
 
-サービス内で使用するapiのことである。
+本サービスサイト内で使用するapiのことである。
 
 ## 共通
 
@@ -17,5 +17,5 @@
 |URL|機能|auth|not auth|
 |---|---|----|--------|
 |/auth|ユーザはログインしているか？(最初に見に行く)|ユーザ詳細|{auth: false}|
-|/:user/:repo|指定Repo取得|repoデータ|repoデータ|
-|/:user|ユーザデータ取得|ユーザデータ|{auth: false}|
+|/users/:user/:repo|指定Repo取得|repoデータ|repoデータ|
+|/users/:user|ユーザデータ取得|ユーザデータ|{auth: false}|
