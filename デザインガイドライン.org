@@ -30,6 +30,7 @@ Color Nameはここを参考にしてください。
 |Light Green 500|@color-green-light-500|#8BC34A|解析ステータスチェックマーク|
 |Red 400|@color-red-400|#EF5350|解析ステータスエラーマーク|
 |Yellow 400|@color-yellow-400|#FFEE58|星マーク選択時|
+|Gray 100|@color-gray-100|#F5F5F5|テーブルアコーディオン部分背景色|
 |Gray 200|@color-gray-200|#EEEEEE|サイト背景色、罫線基本色|
 |Gray 300|@color-gray-300|#E0E0E0|チーム選択時背景色、星マーク非選択時、検索窓枠線、「>」の色（白地時）|
 |Gray 500|@color-gray-500|#9E9E9E|テーブル見出し、ページャー|
